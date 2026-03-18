@@ -3,7 +3,7 @@
 ## Prerequisites
 It is up to developers to prepare the host machine; it requires:
 
-* [Setup Cross Compiler](https://github.com/compulab-yokneam/linux-compulab/wiki/Setup-Cross-Compiler)
+* [Setup Cross Compiler](https://github.com/compulab-yokneam/linux-compulab/wiki/Cross-Compiler)
 
 ## CompuLab Linux Kernel setup
 
