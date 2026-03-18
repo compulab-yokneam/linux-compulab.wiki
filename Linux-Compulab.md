@@ -4,6 +4,11 @@
 It is up to developers to prepare the host machine; it requires:
 
 * [Setup Cross Compiler](https://github.com/compulab-yokneam/linux-compulab/wiki/Cross-Compiler)
+* Install these packages:
+```
+sudo apt-get update
+sudo apt-get install --yes build-essential
+```
 
 ## CompuLab Linux Kernel setup
 
