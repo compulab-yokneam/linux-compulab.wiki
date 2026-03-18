@@ -46,4 +46,3 @@ nice make O=build -j`nproc`
 ```
 
 * [Deploy the CompuLab Linux Kernel to CompuLab devices](https://github.com/compulab-yokneam/Documentation/blob/master/etc/linux_kernel_deployment.md#create-deb-package)
-Welcome to the linux-compulab wiki!
