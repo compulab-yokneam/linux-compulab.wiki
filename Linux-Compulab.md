@@ -45,9 +45,14 @@ make O=build ${MACHINE}_defconfig
 make O=build menuconfig
 ```
 
-* Build the kernel
+* Build the kernel, modules and device tree files:
 ```
 nice make O=build -j`nproc`
+```
+
+* Build the device tree files only:
+```
+nice make O=build -j`nproc` dtbs
 ```
 
 * [Deploy the CompuLab Linux Kernel to CompuLab devices](https://github.com/compulab-yokneam/Documentation/blob/master/etc/linux_kernel_deployment.md#create-deb-package)
