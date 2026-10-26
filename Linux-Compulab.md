@@ -29,7 +29,8 @@ mkdir -p compulab-kernel && cd compulab-kernel
 
 * Clone the source code:
 ```
-git clone -b linux-compulab_v6.6.52-imx8mp https://github.com/compulab-yokneam/linux-compulab.git
+target_branch=linux-compulab_v6.18.20
+git clone -b ${target_branch} https://github.com/compulab-yokneam/linux-compulab.git
 cd linux-compulab
 ```
 
