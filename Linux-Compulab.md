@@ -26,6 +26,7 @@ mkdir -p compulab-kernel && cd compulab-kernel
 |som-imx8m-plus|export MACHINE=compulab_v8
 |iot-gate-imx8plus|export MACHINE=compulab_v8
 |iotdin-imx8p|export MACHINE=compulab_v8
+|iot-gate-imx8pv2|export MACHINE=compulab_v8
 
 * Clone the source code:
 ```
