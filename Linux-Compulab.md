@@ -22,6 +22,7 @@ mkdir -p compulab-kernel && cd compulab-kernel
 | Machine | Command Line |
 |---|---|
 |mcm-imx8m-plus|export MACHINE=compulab_v8
+|mcm-imx8pv2|export MACHINE=compulab_v8
 |ucm-imx8m-plus|export MACHINE=compulab_v8
 |som-imx8m-plus|export MACHINE=compulab_v8
 |iot-gate-imx8plus|export MACHINE=compulab_v8
