@@ -57,5 +57,13 @@ nice make O=build -j`nproc`
 ```
 nice make O=build -j`nproc` dtbs
 ```
-
-* [Deploy the CompuLab Linux Kernel to CompuLab devices](https://github.com/compulab-yokneam/Documentation/blob/master/etc/linux_kernel_deployment.md#create-deb-package)
+## Create linux-image deb packages
+* Issue ``bindeb-pkg``
+```
+nice make O=build -j`nproc` bindeb-pkg
+```
+* Install procedure<br>
+Copy the created packages to the device and issue:
+```
+dpkg -i /path/to/deb/folder/*.deb
+```
